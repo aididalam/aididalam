@@ -1,7 +1,7 @@
 # Hi, I'm Aidid Alam 👋
 
 Software engineer building SaaS platforms, from architecture to payments to production.
-Engineering Team Lead at [Sugartaste](https://sugartaste.co.jp/) (Tokyo, remote) · part-time CTO at MenuKai · MSc in Computer Science student at Independent University, Bangladesh.
+Engineering Team Lead at [Sugartaste](https://sugartaste.co.jp/) (Tokyo, remote) ·
 
 🌐 **[aididalam.com](https://aididalam.com)** · 📅 **[Book a 30-minute call](https://aididalam.com/book)** · ✍️ **[Writing](https://aididalam.com/writing)**
 
